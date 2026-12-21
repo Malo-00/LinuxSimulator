@@ -1,0 +1,11 @@
+# Build outputs
+build/
+build_cmake/
+linux_simulator
+linux_simulator.exe
+project_tests
+project_tests.exe
+project_tests_sanitized
+*.o
+*.obj
+*.exe
